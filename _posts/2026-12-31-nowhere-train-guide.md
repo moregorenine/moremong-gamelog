@@ -3,6 +3,9 @@ title: 行き先のない列車 Nowhere Train 공략 가이드
 date: 2026-12-31 09:00:00 +0900
 categories: [게임 공략]
 tags: [Nowhere Train, 호러 게임, 공략]
+image:
+  path: /assets/img/posts/nowhere-train/thumbnail.svg
+  alt: Nowhere Train 공략 가이드 — 열린 열차 문 앞에 서 있는 승객
 ---
 
 **行き先のない列車 Nowhere Train**은 Sloppy Studio가 만든 무료 브라우저 호러 게임입니다. 플레이어는 밤 열차의 차장이 되어, 4량짜리 열차의 문을 열고 닫으며 인간 승객만 태우고 인간으로 위장한 존재, 즉 미믹을 걸러내야 합니다.
