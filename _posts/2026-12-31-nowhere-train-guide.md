@@ -1,6 +1,6 @@
 ---
 title: 行き先のない列車 Nowhere Train 공략 가이드
-date: 2026-12-31 10:30:00 +0900
+date: 2026-12-31 09:00:00 +0900
 categories: [게임 공략]
 tags: [Nowhere Train, 호러 게임, 공략]
 ---
