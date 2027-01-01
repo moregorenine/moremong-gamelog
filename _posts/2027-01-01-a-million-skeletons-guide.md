@@ -3,6 +3,9 @@ title: A Million Skeletons 공략 가이드 — 막대기 하나로 해골 100�
 date: 2027-01-01 09:00:00 +0900
 categories: [게임 공략]
 tags: [A Million Skeletons, 인크리멘털, 공략]
+image:
+  path: /assets/img/posts/a-million-skeletons/thumbnail.webp
+  alt: A Million Skeletons 공략 가이드 — 나뭇가지 하나로 해골 무리와 맞서는 장면
 ---
 
 **A Million Skeletons**는 Janin Matkat이 만든 무료 인크리멘털 액션 게임입니다. 골짜기에 서 있는 해골 100만 마리를 막대기 하나로 시작해 전부 부수는 게임으로, 부순 해골은 영원히 사라지고 비어 가는 땅 자체가 진행도가 됩니다.
